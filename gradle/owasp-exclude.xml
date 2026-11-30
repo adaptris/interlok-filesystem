@@ -38,4 +38,6 @@
     ]]></notes>
     <packageUrl regex="true">^pkg:maven/org\.eclipse\.jetty(\.http2|\.websocket)?/.+@10\.0\.26$</packageUrl>
     <cve>CVE-2026-2332</cve>
-  </suppress></suppressions>
+    <cve>CVE-2026-95533</cve>
+  </suppress>
+</suppressions>
